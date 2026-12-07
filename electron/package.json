@@ -25,12 +25,12 @@
     "@kubus/server": "workspace:*",
     "@kubus/shared": "workspace:*",
     "@types/node": "^24.19.2",
-    "electron": "^45.0.0",
+    "electron": "^45.6.1",
     "electron-builder": "^26.18.0",
     "electron-updater": "^6.8.11",
     "esbuild": "^0.28.2",
     "fix-path": "^5.0.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "typescript": "^7.0.2"
   }
 }
